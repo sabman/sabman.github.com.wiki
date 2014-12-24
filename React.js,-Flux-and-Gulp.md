@@ -14,4 +14,4 @@ npm install -g gulp
 npm install
 ```
 
-To start the server just run `gulp` and it will load up the web page on <localhost:3000>
+To start the server just run `gulp` and it will load up the web page on <http://localhost:3000>
